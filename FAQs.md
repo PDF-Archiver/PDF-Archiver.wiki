@@ -1,4 +1,4 @@
-### Workflow
+### What is the basic workflow?
 * Start **PDF Archiver**
 * Set archive path in the preferences (`⌘ ,`)
 * Select untagged documents via the *Add PDFs* button or `⌘ o`
@@ -7,11 +7,25 @@
     * Write a description
     * Choose tags in the search field and press the return key: `⏎`
 * Save the attributes by pressing the *Save* button or `⌘ s`
-### How do I delete tags from a document
+
+### What will my archive structure look like?
+```
+.
+└── Archive
+    ├── 2017
+    │   ├── 2017-05-12--apple-macbook__apple_bill.pdf
+    │   └── 2017-01-02--this-is-a-document__bill_vacation.pdf
+    └── 2018
+        ├── 2018-04-30--this-might-be-important__work_travel.pdf
+        ├── 2018-05-26--parov-stelar__concert_ticket.pdf
+        └── 2018-12-01--master-thesis__finally_longterm_university.pdf
+```
+
+### How do I delete tags from a document?
 * Select a document in **PDF Archiver**.
 * Click on the tag in the document attributes area, which should be removed.
 
-### Reset all settings
+### How do I reset all settings?
 * Open the App
 * Select in the Menu Bar: Help > Reset Settings
 
