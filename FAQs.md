@@ -32,5 +32,5 @@
 ----
 
 ### Could not find your question here?
-* Get in contact with us at [Slack](https://pdf-archiver.slack.com).
+* Get in contact with us at [Slack](https://pdf-archiver.slack.com)
 * Send a [mail](mailto:FAQ@pdf-archiver.io?subject=FAQ)
