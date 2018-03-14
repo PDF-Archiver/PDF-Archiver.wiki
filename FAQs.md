@@ -8,6 +8,12 @@
     * Choose tags in the search field and press the return key: `⏎`
 * Save the attributes by pressing the *Save* button or `⌘ s`
 
+### How can I fix missing tags?
+Click on the Menu Bar in **PDF Archiver**: `Help > Update tags`<br>
+This will refresh the available tags by analysing the tags in your archive.
+Normally, this step should not be necessary.
+Please consider to open an [issue](https://github.com/PDF-Archiver/PDF-Archiver/issues) if you have to use this workaround.
+
 ### What will my archive structure look like?
 ```
 .
