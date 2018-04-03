@@ -8,7 +8,7 @@
     * Choose tags in the search field and press the return key: `⏎`
 * Save the attributes by pressing the *Save* button or `⌘ s`
 
-### How can I fix a problem while saving a document?
+### It is not possible to save a document, what can I do?
 * Reset the settings: `Help > Reset Settings`
 * Set the archive path again via the preferences: `⌘ ,`
 
