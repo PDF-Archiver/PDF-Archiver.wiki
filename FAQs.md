@@ -8,6 +8,10 @@
     * Choose tags in the search field and press the return key: `⏎`
 * Save the attributes by pressing the *Save* button or `⌘ s`
 
+### How can I fix a problem while saving a document?
+* Reset the settings: `Help > Reset Settings`
+* Set the archive path again via the preferences: `⌘ ,`
+
 ### How can I fix missing tags?
 Click on the Menu Bar in **PDF Archiver**: `Help > Update tags`<br>
 This will refresh the available tags by analysing the tags in your archive.
@@ -33,7 +37,7 @@ Please consider to open an [issue](https://github.com/PDF-Archiver/PDF-Archiver/
 
 ### How do I reset all settings?
 * Open the App
-* Select in the Menu Bar: Help > Reset Settings
+* Select in the Menu Bar: `Help > Reset Settings`
 
 ----
 
