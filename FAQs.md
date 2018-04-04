@@ -35,6 +35,10 @@ Please consider to open an [issue](https://github.com/PDF-Archiver/PDF-Archiver/
 * Select a document in **PDF Archiver**.
 * Click on the tag in the document attributes area, which should be removed.
 
+### How do I zoom?
+* Use the pinch-to-zoom gesture on your trackpad: <https://support.apple.com/en-us/HT204895>
+* Use the keyboard shortcuts `⌘ +` and `⌘ -`
+
 ### How do I reset all settings?
 * Open the App
 * Select in the Menu Bar: `Help > Reset Settings`
