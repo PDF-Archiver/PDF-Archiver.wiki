@@ -18,6 +18,9 @@ This will refresh the available tags by analysing the tags in your archive.
 Normally, this step should not be necessary.
 Please consider to open an [issue](https://github.com/PDF-Archiver/PDF-Archiver/issues) if you have to use this workaround.
 
+### Where can I find my documents after the renaming?
+All the renamed documents can be found at the path you have specified in the preferences (`⌘ ,`).
+
 ### What will my archive structure look like?
 ```
 .
